@@ -1,0 +1,53 @@
+{
+  "status": "FAIL",
+  "counts": {
+    "PASS": 2,
+    "FAIL": 1,
+    "REVIEW": 1
+  },
+  "cases": [
+    {
+      "id": "lsb",
+      "expected_valid": true,
+      "expected_index": 1,
+      "observed_valid": true,
+      "observed_index": 1,
+      "status": "PASS",
+      "mismatches": [],
+      "missing": []
+    },
+    {
+      "id": "msb",
+      "expected_valid": true,
+      "expected_index": 4,
+      "observed_valid": true,
+      "observed_index": 1,
+      "status": "FAIL",
+      "mismatches": [
+        "observed_index"
+      ],
+      "missing": []
+    },
+    {
+      "id": "empty",
+      "expected_valid": false,
+      "expected_index": null,
+      "observed_valid": false,
+      "observed_index": null,
+      "status": "PASS",
+      "mismatches": [],
+      "missing": []
+    },
+    {
+      "id": "incomplete",
+      "expected_valid": true,
+      "expected_index": 4,
+      "observed_valid": true,
+      "status": "REVIEW",
+      "mismatches": [],
+      "missing": [
+        "observed_index"
+      ]
+    }
+  ]
+}

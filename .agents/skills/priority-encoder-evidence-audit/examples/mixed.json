@@ -1,0 +1,8 @@
+{
+  "cases": [
+    {"id":"lsb","width":5,"mask":"0x12","priority":"lsb","observed_valid":true,"observed_index":1},
+    {"id":"msb","width":5,"mask":"0x12","priority":"msb","observed_valid":true,"observed_index":1},
+    {"id":"empty","width":5,"mask":"0x00","priority":"msb","observed_valid":false,"observed_index":null},
+    {"id":"incomplete","width":5,"mask":"0x10","priority":"msb","observed_valid":true}
+  ]
+}
